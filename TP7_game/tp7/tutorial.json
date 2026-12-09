@@ -1,0 +1,12 @@
+{
+  "title": "How to play",
+  "steps": [
+    {"text": "Welcome! This short demo shows how to play.", "action": "wait", "frames": 90},
+    {"text": "Move with W A S D or the arrow keys.", "action": "move", "args": {"direction": "up"}, "frames": 40},
+    {"text": "Move with W A S D or the arrow keys.", "action": "move", "args": {"direction": "right"}, "frames": 40},
+    {"text": "Hold SPACE to fire at the nearest monster.", "action": "fire", "frames": 150},
+    {"text": "Press TAB to change the fire mode (Single, Burst, Rapid, Circular).", "action": "cycle_mode", "args": {"fire": true}, "frames": 120},
+    {"text": "Press F2 to recruit a monster ally (player 2: I J K L to move, U to fire).", "action": "ally", "frames": 150},
+    {"text": "Collect coins and power-ups. P = pause, Q/E = change weapon, B = shop between levels.", "action": "wait", "frames": 120}
+  ]
+}

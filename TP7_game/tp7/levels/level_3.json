@@ -1,0 +1,21 @@
+{
+  "name": "Space Patrol",
+  "world": "tp5.worlds.SpaceWorldFactory",
+  "monsters": [
+    {
+      "key": "robot",
+      "count": 2
+    },
+    {
+      "key": "flying",
+      "count": 2
+    },
+    {
+      "key": "shooter",
+      "count": 2
+    }
+  ],
+  "hp_mult": 1.2,
+  "speed_mult": 1.05,
+  "spawn_interval": 50
+}

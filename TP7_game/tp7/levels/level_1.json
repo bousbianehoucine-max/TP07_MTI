@@ -1,0 +1,17 @@
+{
+  "name": "Space Arrival",
+  "world": "tp5.worlds.SpaceWorldFactory",
+  "monsters": [
+    {
+      "key": "robot",
+      "count": 3
+    },
+    {
+      "key": "fast",
+      "count": 2
+    }
+  ],
+  "hp_mult": 1.0,
+  "speed_mult": 1.0,
+  "spawn_interval": 60
+}

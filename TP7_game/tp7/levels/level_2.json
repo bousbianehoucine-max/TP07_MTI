@@ -1,0 +1,18 @@
+{
+  "name": "Fantasy Forest",
+  "world": "tp5.worlds.FantasyWorldFactory",
+  "monsters": [
+    {
+      "key": "zombie",
+      "count": 3,
+      "creator": "tp5.monsters.ZombieCreator"
+    },
+    {
+      "key": "normal",
+      "count": 2
+    }
+  ],
+  "hp_mult": 1.1,
+  "speed_mult": 1.0,
+  "spawn_interval": 55
+}

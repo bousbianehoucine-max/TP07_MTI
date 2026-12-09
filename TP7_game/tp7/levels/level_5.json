@@ -1,0 +1,18 @@
+{
+  "name": "Golem Boss",
+  "world": "tp5.worlds.SpaceWorldFactory",
+  "monsters": [
+    {
+      "key": "robot",
+      "count": 2
+    },
+    {
+      "key": "tank",
+      "count": 2
+    }
+  ],
+  "boss": "boss_golem",
+  "hp_mult": 1.4,
+  "speed_mult": 1.1,
+  "spawn_interval": 45
+}
